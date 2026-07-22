@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ариша | Личный сайт</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:Arial,sans-serif;
+
+    background:#09090f;
+
+    color:white;
+
+    overflow-x:hidden;
+
+}
+
+
+/* ЦВЕТОЧНЫЙ ФОН */
+
+.flowers{
+
+    position:fixed;
+
+    width:100%;
+
+    height:100%;
+
+    top:0;
+
+    left:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+    z-index:0;
+
+}
+
+
+.flowers span{
+
+    position:absolute;
+
+    top:-60px;
+
+    font-size:35px;
+
+    animation:fall linear infinite;
+
+    opacity:.8;
+
+}
+
+
+.flowers span:nth-child(1){
+left:5%;
+animation-duration:12s;
+}
+
+.flowers span:nth-child(2){
+left:15%;
+animation-duration:9s;
+font-size:45px;
+}
+
+.flowers span:nth-child(3){
+left:30%;
+animation-duration:14s;
+}
+
+.flowers span:nth-child(4){
+left:45%;
+animation-duration:10s;
+}
+
+.flowers span:nth-child(5){
+left:60%;
+animation-duration:13s;
+}
+
+.flowers span:nth-child(6){
+left:75%;
+animation-duration:8s;
+}
+
+.flowers span:nth-child(7){
+left:90%;
+animation-duration:11s;
+}
+
+.flowers span:nth-child(8){
+left:25%;
+animation-duration:15s;
+}
+
+
+@keyframes fall{
+
+0%{
+transform:translateY(-100px) rotate(0deg);
+}
+
+100%{
+transform:translateY(110vh) rotate(360deg);
+}
+
+}
+
+
+
+header,
+section,
+footer{
+
+position:relative;
+
+z-index:1;
+
+}
+
+
+/* МЕНЮ */
+
+header{
+
+position:fixed;
+
+top:0;
+
+width:100%;
+
+padding:20px;
+
+background:rgba(0,0,0,.6);
+
+backdrop-filter:blur(10px);
+
+}
+
+
+nav{
+
+display:flex;
+
+justify-content:center;
+
+gap:25px;
+
+flex-wrap:wrap;
+
+}
+
+
+nav a{
+
+color:white;
+
+text-decoration:none;
+
+}
+
+
+nav a:hover{
+
+color:#f472b6;
+
+}
+
+
+/* ГЛАВНАЯ */
+
+.hero{
+
+height:100vh;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+flex-direction:column;
+
+text-align:center;
+
+background:
+linear-gradient(135deg,#111827,#581c87);
+
+}
+
+
+.hero h1{
+
+font-size:80px;
+
+color:#f9a8d4;
+
+}
+
+
+.hero p{
+
+font-size:22px;
+
+margin:20px;
+
+}
+
+
+
+/* СЕКЦИИ */
+
+section{
+
+padding:100px 10%;
+
+}
+
+
+h2{
+
+text-align:center;
+
+font-size:40px;
+
+margin-bottom:40px;
+
+color:#f9a8d4;
+
+}
+
+
+
+/* ГАЛЕРЕЯ */
+
+.gallery{
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+gap:20px;
+
+}
+
+
+.window{
+
+width:900px;
+
+overflow:hidden;
+
+}
+
+
+.track{
+
+display:flex;
+
+gap:20px;
+
+transition:.5s;
+
+}
+
+
+.track img{
+
+width:280px;
+
+height:360px;
+
+object-fit:cover;
+
+border-radius:25px;
+
+box-shadow:0 10px 30px black;
+
+}
+
+
+.arrow{
+
+width:55px;
+
+height:55px;
+
+border:none;
+
+border-radius:50%;
+
+background:#ec4899;
+
+color:white;
+
+font-size:30px;
+
+cursor:pointer;
+
+}
+
+
+.arrow:hover{
+
+background:#f472b6;
+
+transform:scale(1.1);
+
+}
+
+
+
+/* КАРТОЧКИ */
+
+.cards{
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+}
+
+
+.card{
+
+background:#18181b;
+
+padding:30px;
+
+border-radius:20px;
+
+}
+
+
+/* КОНТАКТЫ */
+
+.contacts{
+
+text-align:center;
+
+line-height:2;
+
+font-size:20px;
+
+}
+
+
+
+footer{
+
+padding:25px;
+
+text-align:center;
+
+background:#000;
+
+}
+
+
+
+/* ТЕЛЕФОН */
+
+@media(max-width:900px){
+
+.hero h1{
+
+font-size:45px;
+
+}
+
+
+.window{
+
+width:300px;
+
+}
+
+
+.track img{
+
+width:300px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- Цветочки -->
+
+<div class="flowers">
+
+<span>🌸</span>
+<span>🌺</span>
+<span>🌷</span>
+<span>🌼</span>
+<span>🌸</span>
+<span>🌺</span>
+<span>🌷</span>
+<span>🌸</span>
+
+</div>
+
+
+
+<header>
+
+<nav>
+
+<a href="#home">Главная</a>
+
+<a href="#about">Обо мне</a>
+
+<a href="#gallery">Галерея</a>
+
+<a href="#contacts">Контакты</a>
+
+</nav>
+
+</header>
+
+
+
+<section class="hero" id="home">
+
+<h1>Ариша</h1>
+
+<p>Добро пожаловать на мой личный сайт 🌸</p>
+
+</section>
+
+
+
+
+<section id="about">
+
+<h2>Обо мне</h2>
+
+<p style="text-align:center">
+
+Привет! Это мой личный сайт.
+Здесь будут мои фотографии,
+проекты и информация обо мне.
+
+</p>
+
+</section>
+
+
+
+
+<section id="gallery">
+
+<h2>Галерея</h2>
+
+
+<div class="gallery">
+
+
+<button class="arrow" onclick="prev()">❮</button>
+
+
+<div class="window">
+
+<div class="track" id="track">
+
+
+<img src="photo1.jpg">
+<img src="photo2.jpg">
+<img src="photo3.jpg">
+<img src="photo4.jpg">
+<img src="photo5.jpg">
+<img src="photo6.jpg">
+<img src="photo7.jpg">
+<img src="photo8.jpg">
+<img src="photo9.jpg">
+<img src="photo10.jpg">
+
+
+</div>
+
+</div>
+
+
+<button class="arrow" onclick="next()">❯</button>
+
+
+</div>
+
+</section>
+
+
+
+
+<section>
+
+<h2>Услуги</h2>
+
+<div class="cards">
+
+<div class="card">✨ Творчество</div>
+
+<div class="card">📸 Фотографии</div>
+
+<div class="card">💎 Проекты</div>
+
+</div>
+
+</section>
+
+
+
+
+<section id="contacts">
+
+<h2>Контакты</h2>
+
+<div class="contacts">
+
+📧 email@example.com
+
+<br>
+
+📱 +7 000 000 00 00
+
+</div>
+
+</section>
+
+
+
+
+<footer>
+
+© 2026 Ариша
+
+</footer>
+
+
+
+<script>
+
+let position=0;
+
+let track=document.getElementById("track");
+
+
+function next(){
+
+if(position>-2100){
+
+position-=300;
+
+track.style.transform=
+`translateX(${position}px)`;
+
+}
+
+}
+
+
+function prev(){
+
+if(position<0){
+
+position+=300;
+
+track.style.transform=
+`translateX(${position}px)`;
+
+}
+
+}
+
+
+</script>
+
+
+</body>
+</html>
